@@ -6,7 +6,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&pause=1000&color=411FF7&random=false&width=435&lines=%F0%9F%8D%B3+Skills+and+Technologies)](https://flimixst.dev)
 --------------------------
 
-* **Languages:** C# (main), Node.js, Python
+* **Languages:** Go, Zig, C#, Node.js, Python
 * **Tools & Frameworks:** Git, VS Code, Vim, Wrangler, .NET
 * **Other:** SQL, REST APIs, gRPC, SignalR, Docker
 
