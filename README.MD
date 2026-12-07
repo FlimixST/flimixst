@@ -1,6 +1,6 @@
 I'm just a cool guy
 
-> Working on [osu!Settings](https://osusettings.top)
+> Working on [setup.moe](https://setup.moe)
 
 ## Contacts
 
